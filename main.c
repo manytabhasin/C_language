@@ -1,5 +1,5 @@
 #include<stdio.h>
 int main(){
-printf("NIGGA");
+printf("ok");
 return 0;
 }
